@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
 <title id="t">Behind the commits</title>
-<desc id="d">GitHub activity for ladicodes: 1,365 contributions in the last year, longest streak 21 days, 36 pull requests, 56 stars across 61 public repositories.</desc>
+<desc id="d">GitHub activity for ladicodes: 1,421 contributions in the last year, longest streak 21 days, 36 pull requests, 56 stars across 62 public repositories.</desc>
 <defs><linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0D9488"/><stop offset="1" stop-color="#0891B2"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2"/><stop offset="0.55" stop-color="#0D9488"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
 <rect x="1" y="1" width="1198" height="458" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
 <text x="40" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#475569"><tspan fill="#0D9488">$</tspan> git log --author=ladicodes --since="1 year ago"</text>
@@ -59,13 +59,13 @@
 <rect x="689.9" y="295.8" width="10.3" height="14.2" rx="1.5" fill="url(#bar)"/>
 <rect x="703.2" y="284.0" width="10.3" height="26.0" rx="1.5" fill="url(#bar)"/>
 <rect x="716.5" y="254.8" width="10.3" height="55.2" rx="1.5" fill="url(#bar)"/>
-<rect x="729.7" y="308.0" width="10.3" height="2.0" rx="1.5" fill="#E2E8F0"/>
+<rect x="729.7" y="290.1" width="10.3" height="19.9" rx="1.5" fill="url(#bar)"/>
 <text x="40" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">Dec 2025</text>
 <text x="740" y="334" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">now</text>
 <text x="740" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">peak 562/wk</text>
 <rect x="790" y="90" width="175" height="72" rx="10" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="790" y="106" width="3" height="40" rx="1.5" fill="#0891B2"/>
-<text x="808" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">1,365</text>
+<text x="808" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">1,421</text>
 <text x="808" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">contributions</text>
 <rect x="981" y="90" width="175" height="72" rx="10" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="981" y="106" width="3" height="40" rx="1.5" fill="#0D9488"/>
@@ -73,7 +73,7 @@
 <text x="999" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">longest streak</text>
 <rect x="790" y="178" width="175" height="72" rx="10" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="790" y="194" width="3" height="40" rx="1.5" fill="#0D9488"/>
-<text x="808" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">0d</text>
+<text x="808" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">1d</text>
 <text x="808" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">current streak</text>
 <rect x="981" y="178" width="175" height="72" rx="10" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="981" y="194" width="3" height="40" rx="1.5" fill="#7C3AED"/>
@@ -85,27 +85,27 @@
 <text x="808" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">stars earned</text>
 <rect x="981" y="266" width="175" height="72" rx="10" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="981" y="282" width="3" height="40" rx="1.5" fill="#7C3AED"/>
-<text x="999" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">61</text>
+<text x="999" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">62</text>
 <text x="999" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">public repos</text>
 <text x="40" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A">Languages I ship with</text>
 <text x="1160" y="384" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">share of code in public repos</text>
 <clipPath id="lc"><rect x="40" y="396" width="1120" height="10" rx="5"/></clipPath><g clip-path="url(#lc)">
-<rect x="40.0" y="396" width="509.1" height="10" fill="#0891B2"/>
-<rect x="549.1" y="396" width="207.5" height="10" fill="#0D9488"/>
-<rect x="756.6" y="396" width="188.0" height="10" fill="#7C3AED"/>
-<rect x="944.7" y="396" width="120.0" height="10" fill="#2563EB"/>
-<rect x="1064.7" y="396" width="39.8" height="10" fill="#94A3B8"/>
-<rect x="1104.5" y="396" width="55.5" height="10" fill="#E2E8F0"/>
+<rect x="40.0" y="396" width="527.5" height="10" fill="#0891B2"/>
+<rect x="567.5" y="396" width="200.9" height="10" fill="#0D9488"/>
+<rect x="768.4" y="396" width="183.1" height="10" fill="#7C3AED"/>
+<rect x="951.5" y="396" width="116.2" height="10" fill="#2563EB"/>
+<rect x="1067.7" y="396" width="38.6" height="10" fill="#94A3B8"/>
+<rect x="1106.3" y="396" width="53.7" height="10" fill="#E2E8F0"/>
 </g>
 <circle cx="45" cy="426" r="5" fill="#0891B2"/>
-<text x="56" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">TypeScript 45%</text>
+<text x="56" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">TypeScript 47%</text>
 <circle cx="195.39999999999998" cy="426" r="5" fill="#0D9488"/>
-<text x="206.39999999999998" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Python 19%</text>
+<text x="206.39999999999998" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Python 18%</text>
 <circle cx="311.4" cy="426" r="5" fill="#7C3AED"/>
-<text x="322.4" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">JavaScript 17%</text>
+<text x="322.4" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">JavaScript 16%</text>
 <circle cx="461.79999999999995" cy="426" r="5" fill="#2563EB"/>
-<text x="472.79999999999995" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Move 11%</text>
+<text x="472.79999999999995" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Move 10%</text>
 <circle cx="560.5999999999999" cy="426" r="5" fill="#94A3B8"/>
-<text x="571.5999999999999" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Rust 4%</text>
+<text x="571.5999999999999" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Rust 3%</text>
 <rect x="1" y="454" width="1198" height="5" rx="2.5" fill="url(#accent)"/>
 </svg>
