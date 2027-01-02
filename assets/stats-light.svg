@@ -90,15 +90,15 @@
 <text x="40" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A">Languages I ship with</text>
 <text x="1160" y="384" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">share of code in public repos</text>
 <clipPath id="lc"><rect x="40" y="396" width="1120" height="10" rx="5"/></clipPath><g clip-path="url(#lc)">
-<rect x="40.0" y="396" width="604.2" height="10" fill="#0891B2"/>
-<rect x="644.2" y="396" width="161.7" height="10" fill="#0D9488"/>
-<rect x="805.9" y="396" width="157.8" height="10" fill="#7C3AED"/>
-<rect x="963.7" y="396" width="92.9" height="10" fill="#2563EB"/>
-<rect x="1056.6" y="396" width="60.4" height="10" fill="#94A3B8"/>
-<rect x="1117.0" y="396" width="43.0" height="10" fill="#E2E8F0"/>
+<rect x="40.0" y="396" width="613.2" height="10" fill="#0891B2"/>
+<rect x="653.2" y="396" width="159.2" height="10" fill="#0D9488"/>
+<rect x="812.5" y="396" width="154.9" height="10" fill="#7C3AED"/>
+<rect x="967.4" y="396" width="91.2" height="10" fill="#2563EB"/>
+<rect x="1058.5" y="396" width="59.3" height="10" fill="#94A3B8"/>
+<rect x="1117.8" y="396" width="42.2" height="10" fill="#E2E8F0"/>
 </g>
 <circle cx="45" cy="426" r="5" fill="#0891B2"/>
-<text x="56" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">TypeScript 54%</text>
+<text x="56" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">TypeScript 55%</text>
 <circle cx="195.39999999999998" cy="426" r="5" fill="#0D9488"/>
 <text x="206.39999999999998" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#475569">Python 14%</text>
 <circle cx="311.4" cy="426" r="5" fill="#7C3AED"/>
